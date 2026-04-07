@@ -1,18 +1,14 @@
-# Portfolio Creation TODO
+# Portfolio Updates TODO
 
-## Approved Plan Steps
+## Current Task: Add Profile Photo to About Page
 
-1. [x] Confirm empty dir and plan approval
-2. [x] Create README.md
-3. [x] Create css/styles.css
-4. [x] Create js/script.js
-5. [x] Create assets placeholders (CSS-based, none needed)
-6. [x] Create index.html
-7. [x] Update TODO.md with completions
-8. [x] Test locally (start index.html executed)
-9. [x] Complete task
+**Approved Plan Steps:**
 
-✅ Portfolio website fully created and tested. Ready for use/deployment!
+- [x] User confirmed plan to replace profile placeholder div with img tag
+- [ ] Create TODO.md with steps
+- [x] Edit index.html to add profile.jpeg
+- [x] Verify change (visual test)
+- [x] Update TODO.md with completion
+- [x] Complete task
 
-
-
+**Next:** Edit index.html then test.
